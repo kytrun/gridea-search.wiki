@@ -1,1 +1,0 @@
-[One](https://github.com/tangkaichuan/gridea-theme-one)
